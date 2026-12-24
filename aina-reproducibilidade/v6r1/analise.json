@@ -1,0 +1,809 @@
+{
+  "completed_runs": 1008,
+  "vectors": {
+    "ECHO": {
+      "complete_blocks": 112,
+      "completed_runs": 336,
+      "indeterminate_runs": 0,
+      "arms": {
+        "A_IPV4": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 53,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.4845292568206787,
+            "p95_s": 0.5016512870788574
+          },
+          "response": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.30101025104522705,
+            "p95_s": 0.3158740997314453
+          },
+          "reaction_from_load": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 1.4477674961090088,
+            "p95_s": 1.4705719947814941
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.20874450249539223,
+            "p95_s": 0.21711808000691235
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26827,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": null,
+          "family_v6_incidents_upper": null,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            }
+          }
+        },
+        "B_IPV6": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 38,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.48588109016418457,
+            "p95_s": 0.49982523918151855
+          },
+          "response": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.3017987012863159,
+            "p95_s": 0.31784629821777344
+          },
+          "reaction_from_load": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 1.4494104385375977,
+            "p95_s": 1.4711894989013672
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.20864327751041856,
+            "p95_s": 0.21686318999854848
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26842,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": null,
+          "family_v4_incidents_upper": null,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "6": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            }
+          }
+        },
+        "C_DUAL": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 42,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.8342963457107544,
+            "p95_s": 0.8517532348632812
+          },
+          "response": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.301174521446228,
+            "p95_s": 0.3182251453399658
+          },
+          "reaction_from_load": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 1.4497592449188232,
+            "p95_s": 1.4744787216186523
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.2095827114826534,
+            "p95_s": 0.21796872399863787
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26838,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            },
+            "6": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            }
+          }
+        }
+      },
+      "primary_B_minus_C": {
+        "paired_risk_difference": 0.0,
+        "discordant_B_only": 0,
+        "discordant_C_only": 0,
+        "mcnemar_exact_p_two_sided": 1.0,
+        "bootstrap_ci95_percentile": null,
+        "degenerate_bootstrap": true,
+        "mcnemar_holm_p_three_vectors": 1
+      },
+      "secondary_B_minus_C": {
+        "detection_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.34898068223680767,
+          "bootstrap_ci95_percentile": [
+            -0.35098629551274435,
+            -0.3468420888696398
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "dynamic_response_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.0008171136890138898,
+          "bootstrap_ci95_percentile": [
+            -0.003794723323413304,
+            0.002067770276750837
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "reaction_from_load_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.0008997150829860143,
+          "bootstrap_ci95_percentile": [
+            -0.00540352293423244,
+            0.0037661067077091764
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "radius_attack_success_rate": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_baseline_success_rate": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_minus_baseline": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_accepted_p95_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.00018523761611634524,
+          "bootstrap_ci95_percentile": [
+            -0.0016553631653226017,
+            0.0013587413538971305
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        }
+      }
+    },
+    "FRAGMENT": {
+      "complete_blocks": 112,
+      "completed_runs": 336,
+      "indeterminate_runs": 0,
+      "arms": {
+        "A_IPV4": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 70,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "response": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "reaction_from_load": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.20898642100655707,
+            "p95_s": 0.21566576696932316
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26810,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": null,
+          "family_v6_incidents_upper": null,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            }
+          }
+        },
+        "B_IPV6": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 87,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.48763561248779297,
+            "p95_s": 0.5021927356719971
+          },
+          "response": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.30284035205841064,
+            "p95_s": 0.32385683059692383
+          },
+          "reaction_from_load": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 1.4472047090530396,
+            "p95_s": 1.4721386432647705
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.2084796380077023,
+            "p95_s": 0.21440956799779087
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26793,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": null,
+          "family_v4_incidents_upper": null,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "6": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            }
+          }
+        },
+        "C_DUAL": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 24,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.8431721925735474,
+            "p95_s": 0.8618745803833008
+          },
+          "response": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.299251914024353,
+            "p95_s": 0.3207814693450928
+          },
+          "reaction_from_load": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 1.4478458166122437,
+            "p95_s": 1.4675447940826416
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.209831183507049,
+            "p95_s": 0.21771680199890397
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26856,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            },
+            "6": {
+              "positive_runs": 112,
+              "zero_alert_runs": 0,
+              "missing_runs": 0
+            }
+          }
+        }
+      },
+      "primary_B_minus_C": {
+        "paired_risk_difference": 0.0,
+        "discordant_B_only": 0,
+        "discordant_C_only": 0,
+        "mcnemar_exact_p_two_sided": 1.0,
+        "bootstrap_ci95_percentile": null,
+        "degenerate_bootstrap": true,
+        "mcnemar_holm_p_three_vectors": 1
+      },
+      "secondary_B_minus_C": {
+        "detection_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.3566181106226785,
+          "bootstrap_ci95_percentile": [
+            -0.3591167437178748,
+            -0.3540698311158589
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "dynamic_response_s": {
+          "n_pairs": 112,
+          "mean_difference": 0.0027884606804166523,
+          "bootstrap_ci95_percentile": [
+            -0.0008921282632010323,
+            0.006352011646543231
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "reaction_from_load_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.003176931824002947,
+          "bootstrap_ci95_percentile": [
+            -0.012426604117665972,
+            0.003911046045167106
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        },
+        "radius_attack_success_rate": {
+          "n_pairs": 93,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_baseline_success_rate": {
+          "n_pairs": 93,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_minus_baseline": {
+          "n_pairs": 93,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_accepted_p95_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.0012343373669279703,
+          "bootstrap_ci95_percentile": [
+            -0.0022598344659984703,
+            -0.00021169417852563908
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        }
+      }
+    },
+    "SOURCE_VALIDATION": {
+      "complete_blocks": 112,
+      "completed_runs": 336,
+      "indeterminate_runs": 0,
+      "arms": {
+        "A_IPV4": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 19,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "response": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "reaction_from_load": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.2087375944975065,
+            "p95_s": 0.2157947859959677
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26861,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": null,
+          "family_v6_incidents_upper": null,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            }
+          }
+        },
+        "B_IPV6": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 42,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "response": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "reaction_from_load": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.20845660950726597,
+            "p95_s": 0.21588524500839412
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26838,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": null,
+          "family_v4_incidents_upper": null,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "6": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            }
+          }
+        },
+        "C_DUAL": {
+          "runs": 112,
+          "all_runs": 112,
+          "incident_lower_all": 0,
+          "incident_upper_all": 0,
+          "unknown_auth_all": 31,
+          "incidents": 0,
+          "device_days": 0.07777777777777778,
+          "rate_per_device_day": 0.0,
+          "risk": 0.0,
+          "risk_ci95_wilson": [
+            0,
+            0.03316134706694211
+          ],
+          "rate_ci95_from_risk": [
+            0.0,
+            47.75233977639664
+          ],
+          "detection": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "response": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "reaction_from_load": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "recovery": {
+            "n_observed": 0,
+            "n_missing": 112,
+            "median_s": null,
+            "p95_s": null
+          },
+          "auth_load_accepted_p95": {
+            "n_observed": 112,
+            "n_missing": 0,
+            "median_s": 0.20940663600049447,
+            "p95_s": 0.2175748419831507
+          },
+          "auth_attempts": 26880,
+          "auth_accepted": 26849,
+          "auth_timeout": 0,
+          "auth_rejected": 0,
+          "family_v4_incidents_lower": 0,
+          "family_v4_incidents_upper": 0,
+          "family_v6_incidents_lower": 0,
+          "family_v6_incidents_upper": 0,
+          "alert_observation_by_family": {
+            "4": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            },
+            "6": {
+              "positive_runs": 0,
+              "zero_alert_runs": 112,
+              "missing_runs": 0
+            }
+          }
+        }
+      },
+      "primary_B_minus_C": {
+        "paired_risk_difference": 0.0,
+        "discordant_B_only": 0,
+        "discordant_C_only": 0,
+        "mcnemar_exact_p_two_sided": 1.0,
+        "bootstrap_ci95_percentile": null,
+        "degenerate_bootstrap": true,
+        "mcnemar_holm_p_three_vectors": 1
+      },
+      "secondary_B_minus_C": {
+        "radius_attack_success_rate": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_baseline_success_rate": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_minus_baseline": {
+          "n_pairs": 100,
+          "mean_difference": 0.0,
+          "bootstrap_ci95_percentile": null,
+          "conditional_on_both_observed": true,
+          "unit": "proportion"
+        },
+        "radius_load_accepted_p95_s": {
+          "n_pairs": 112,
+          "mean_difference": -0.001039382552400119,
+          "bootstrap_ci95_percentile": [
+            -0.0023242909352185442,
+            0.0001607494761434022
+          ],
+          "conditional_on_both_observed": true,
+          "unit": "seconds"
+        }
+      }
+    }
+  },
+  "overall_equal_vector_weight_B_minus_C": {
+    "complete_blocks": 112,
+    "risk_difference": 0.0,
+    "bootstrap_ci95_percentile": null,
+    "degenerate_bootstrap": true
+  }
+}
