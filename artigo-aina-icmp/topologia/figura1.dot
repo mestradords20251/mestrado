@@ -1,0 +1,33 @@
+graph G {
+graph [rankdir=TB,bgcolor="white",pad=0.3,nodesep=0.30,ranksep=0.47]; node [style="filled,rounded",shape=box,fontname="DejaVu Sans",fontsize=11,margin="0.15,0.12",fillcolor="#e0edf4",color="#91aabe",fontcolor="#133650"]; edge [fontname="DejaVu Sans",fontsize=9,color="#7192aa",fontcolor="#354859"];
+"ATTACKER-1" [fillcolor="#f7e1d8",fontcolor="#133650"];
+"ATTACKER-2" [fillcolor="#f7e1d8",fontcolor="#133650"];
+"ATTACKER-3" [fillcolor="#f7e1d8",fontcolor="#133650"];
+"ISP-SIM" [fillcolor="#e0edf4",fontcolor="#133650"];
+"EDGE" [fillcolor="#114766",fontcolor="white"];
+"FW-IDS" [fillcolor="#114766",fontcolor="white"];
+"ACCESS-SW" [fillcolor="#e0edf4",fontcolor="#133650"];
+"CLIENT-LEGIT" [fillcolor="#e0edf4",fontcolor="#133650"];
+"RADIUS-SP" [fillcolor="#11726b",fontcolor="white"];
+"RADIUS-FED" [fillcolor="#11726b",fontcolor="white"];
+"RADIUS-IDP" [fillcolor="#11726b",fontcolor="white"];
+"SERVICES-SW" [fillcolor="#e0edf4",fontcolor="#133650"];
+"APP-IPERF" [fillcolor="#e0edf4",fontcolor="#133650"];
+"METRICS" [fillcolor="#e0edf4",fontcolor="#133650"];
+"MGMT-INTERNET" [fillcolor="#e0edf4",fontcolor="#133650"];
+"ATTACKER-1" -- "ISP-SIM" [label="  1"];
+"ATTACKER-2" -- "ISP-SIM" [label="  2"];
+"ATTACKER-3" -- "ISP-SIM" [label="  3"];
+"ISP-SIM" -- "EDGE" [label="  4"];
+"EDGE" -- "FW-IDS" [label="  5"];
+"ACCESS-SW" -- "CLIENT-LEGIT" [label="  6"];
+"FW-IDS" -- "ACCESS-SW" [label="  7"];
+"FW-IDS" -- "RADIUS-SP" [label="  8"];
+"FW-IDS" -- "RADIUS-FED" [label="  9"];
+"FW-IDS" -- "SERVICES-SW" [label="  10"];
+"SERVICES-SW" -- "APP-IPERF" [label="  11"];
+"SERVICES-SW" -- "METRICS" [label="  12"];
+"ISP-SIM" -- "MGMT-INTERNET" [label="  13"];
+"RADIUS-FED" -- "RADIUS-IDP" [label="  14"];
+{rank=same;"ISP-SIM";"MGMT-INTERNET";}
+}

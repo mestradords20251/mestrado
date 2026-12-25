@@ -1,0 +1,15 @@
+id,no_a,interface_a,no_b,interface_b,tecnologia,capacidade,atraso,perda
+1,ATTACKER-1,eth0,ISP-SIM,Ethernet0,Ethernet virtual,não especificada,não configurado,não configurada
+2,ATTACKER-2,eth0,ISP-SIM,Ethernet1,Ethernet virtual,não especificada,não configurado,não configurada
+3,ATTACKER-3,eth0,ISP-SIM,Ethernet2,Ethernet virtual,não especificada,não configurado,não configurada
+4,EDGE,eth0,ISP-SIM,Ethernet3,Ethernet virtual,não especificada,não configurado,não configurada
+5,EDGE,eth1,FW-IDS,eth0,Ethernet virtual,não especificada,não configurado,não configurada
+6,CLIENT-LEGIT,eth0,ACCESS-SW,Ethernet0,Ethernet virtual,não especificada,não configurado,não configurada
+7,FW-IDS,eth1,ACCESS-SW,Ethernet1,Ethernet virtual,não especificada,não configurado,não configurada
+8,FW-IDS,eth2,RADIUS-SP,eth0,Ethernet virtual,não especificada,não configurado,não configurada
+9,FW-IDS,eth3,RADIUS-FED,eth0,Ethernet virtual,não especificada,não configurado,não configurada
+10,FW-IDS,eth4,SERVICES-SW,Ethernet0,Ethernet virtual,não especificada,não configurado,não configurada
+11,APP-IPERF,eth0,SERVICES-SW,Ethernet1,Ethernet virtual,não especificada,não configurado,não configurada
+12,METRICS,eth0,SERVICES-SW,Ethernet2,Ethernet virtual,não especificada,não configurado,não configurada
+13,MGMT-INTERNET,nat0,ISP-SIM,Ethernet4,Ethernet virtual,não especificada,não configurado,não configurada
+14,RADIUS-FED,eth1,RADIUS-IDP,eth0,Ethernet virtual,não especificada,não configurado,não configurada
